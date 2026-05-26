@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Dart / Flutter
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+pubspec.lock
+
+# Generated platform folders — recreated via:
+#   flutter create . --platforms=web,android,ios
+app/android/
+app/ios/
+app/web/
+app/linux/
+app/macos/
+app/windows/
+
+# Persisted runtime state
+server/data/
+
+# Editor / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
